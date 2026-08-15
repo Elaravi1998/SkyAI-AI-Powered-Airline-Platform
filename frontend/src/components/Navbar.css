@@ -1,0 +1,181 @@
+/* ================================================
+   LUFTHANSA-INSPIRED PROFESSIONAL NAVBAR STYLES
+   ================================================ */
+
+.navbar-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: linear-gradient(135deg, #00004d 0%, #05164d 100%);
+  border-bottom: 3px solid #ffab00;
+  box-shadow: 0 4px 20px rgba(0, 0, 77, 0.25);
+  padding: 0 2rem;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none !important;
+}
+
+.brand-icon-wrapper {
+  background: #ffab00;
+  color: #00004d;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: 0 4px 12px rgba(255, 171, 0, 0.35);
+  transition: transform 0.3s ease;
+}
+
+.nav-brand:hover .brand-icon-wrapper {
+  transform: rotate(-10deg) scale(1.08);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  color: #ffffff;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.brand-title span {
+  color: #ffab00;
+}
+
+.brand-tagline {
+  color: #cbd5e1;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 2px 0 0 0;
+}
+
+/* Nav Links */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link-item {
+  color: #e2e8f0 !important;
+  text-decoration: none !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 18px;
+  border-radius: 25px;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link-item:hover {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-1px);
+}
+
+.nav-link-item.active {
+  color: #ffab00 !important;
+  background: rgba(255, 171, 0, 0.1);
+  font-weight: 700;
+}
+
+/* Login Button Accent */
+.nav-link-login {
+  background: #ffab00 !important;
+  color: #00004d !important;
+  font-weight: 800 !important;
+  padding: 9px 24px !important;
+  box-shadow: 0 4px 14px rgba(255, 171, 0, 0.3);
+  margin-left: 10px;
+}
+
+.nav-link-login:hover {
+  background: #f9ba00 !important;
+  color: #00004d !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(255, 171, 0, 0.45);
+}
+
+/* Mobile Toggle Icon */
+.mobile-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 26px;
+  cursor: pointer;
+  padding: 6px;
+}
+
+/* Responsive Mobile Layout */
+@media screen and (max-width: 992px) {
+  .navbar-header {
+    padding: 0 1.5rem;
+    height: 70px;
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #05164d;
+    border-bottom: 3px solid #ffab00;
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 12px;
+    transform: translateY(-150%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.35s ease-in-out;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  }
+
+  .nav-menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-link-item {
+    width: 100%;
+    justify-content: center;
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  .nav-link-login {
+    margin-left: 0;
+    margin-top: 6px;
+  }
+}

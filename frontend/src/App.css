@@ -1,0 +1,255 @@
+/*Banner form*/
+.myform{
+    margin-top:-250px !important;
+}
+
+.searchflight{
+    margin-top: 20px;
+    border: none;
+    color: #fff;
+    background-image: linear-gradient(30deg, #0400ff, #4ce3f7);
+    border-radius: 20px;
+    background-size: 100% auto;
+    font-family: inherit;
+    font-size: 17px;
+    padding: 0.6em 1.5em;
+}
+
+.searchflight:hover {
+    background-position: right center;
+    background-size: 200% auto;
+    -webkit-animation: pulse 2s infinite;
+    animation: pulse512 1.5s infinite;
+   }
+   
+   @keyframes pulse512 {
+    0% {
+     box-shadow: 0 0 0 0 #05bada66;
+    }
+   
+    70% {
+     box-shadow: 0 0 0 10px rgb(218 103 68 / 0%);
+    }
+   
+    100% {
+     box-shadow: 0 0 0 0 rgb(218 103 68 / 0%);
+    }
+   }
+
+
+   
+
+/*Ending Banner form*/
+
+/* 2 grid images */
+
+.text1{
+    position: absolute;
+    margin-left: 15px;
+    margin-top: -200px;
+    color: white;
+    font-weight: 700;
+    font-size:larger;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.text2{
+    position: absolute;
+    margin-left: 15px;
+    margin-top: -165px;
+    color: white;
+    font-weight: 400;
+    font-size:25px;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+.text3{
+    position: absolute;
+    margin-left: 30px;
+    margin-top: -200px;
+    color: #00004d;
+    font-weight: 600;
+    font-size:20px;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+.text4{
+    position: absolute;
+    margin-left: 30px;
+    margin-top: -165px;
+    color:#8585e0;
+    font-weight: 400;
+    font-size:25px;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+
+/* Ending 2 grid images */
+
+/* react js cards in grids */
+
+.topics{
+    font-family: Arial, Helvetica, sans-serif;
+    color:#00004d;
+}
+.T1,.T2,.T3,.T4{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #00004d;
+    font-size:large;
+    font-weight: bold;
+}
+
+#services{
+    border: none;
+}
+
+/* Ending react js cards in grids */
+
+
+/*Swiper images*/
+
+#app {
+    height: 100%;
+  }
+  html,
+  body {
+    position: relative;
+    height: 100%;
+  }
+  
+  body {
+    background: #eee;
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #000;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+  
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+ #country{
+    text-align: left;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+ }
+ #currency{
+    text-align: right;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+
+ /* Ending Swiper images*/ 
+
+ /*Login page */
+
+ .login{
+    font-size:medium;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: normal;
+    color:#595959;
+ }
+
+ .travel{
+    border: ridge;
+    box-shadow:inset;
+    background-color: white;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    padding-left: 40px !important;
+    margin-right: 2px;
+    
+ }
+ .bookingcode{
+    border: ridge;
+    box-shadow:inset;
+    background-color: white;
+    padding-top: 35px;
+    padding-bottom: 30px;
+    padding-left: 40px !important;
+    margin-right: 2px;
+    margin-left: 575px;
+    margin-top: -220px !important;  
+ }
+
+ .bookingcode1{
+    border-top: hidden;
+    border-left: hidden;
+    padding-right: 120px;
+    margin-left: 20px;
+ }
+
+ .lastname{
+    border-top: hidden;
+    border-left: hidden;
+    padding-right: 120px;
+    margin-left: 20px;
+ }
+
+ .login1{
+    padding: 10px 40px !important;
+ }
+
+ /*Ending Login page */
+
+ /*2 image section in home page hyderabed and bengaluru*/
+
+ #bookhyd{
+    border-style:hidden;
+    border-radius:10px;
+    border-color:rgb(193, 197, 197);
+    padding:10px; 
+    margin-left:400px;
+     width:850px;
+    margin-top:-800px;
+    
+    }
+    #hydform{
+       border-style:hidden;
+       width:250px;
+       padding:30px 50px;
+       background-color: white;
+    }
+
+    #hydgrid{
+        border-style:hidden;
+        padding:20px;
+        
+    }
+    #hydgrid1{
+        border-style:hidden;
+        padding:20px;
+    
+    }
+
+    @media screen and (max-width :680px){
+      
+    }
+    
+    /*Ending 2 image section in home page hyderabed and bengaluru*/
+
+    a{
+        text-decoration: none !important;
+        color:#595959 !important;
+    }    
+
+   .log1{
+    font-Family:Helvetica;
+     font-Weight:bold;
+      font-Size:18px;
+   }

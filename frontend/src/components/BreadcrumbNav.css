@@ -1,0 +1,56 @@
+/* Dynamic Breadcrumb Header Styling */
+.breadcrumb-nav-wrapper {
+  background: #f1f5f9;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 12px 0;
+  margin-bottom: 24px;
+}
+
+.custom-breadcrumb-bar {
+  margin: 0;
+  padding: 0;
+  background: transparent !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.custom-breadcrumb-bar .breadcrumb-item + .breadcrumb-item::before {
+  display: none !important; /* Hide default browser slash */
+}
+
+.breadcrumb-link {
+  color: #00004d !important;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.breadcrumb-link:hover {
+  color: #ffab00 !important;
+}
+
+.home-icon {
+  font-size: 14px;
+  color: #00004d;
+}
+
+.separator-icon {
+  font-size: 10px;
+  color: #94a3b8;
+  margin: 0 8px;
+}
+
+.breadcrumb-active-item {
+  color: #475569 !important;
+  font-weight: 700;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.breadcrumb-active-item span {
+  color: #00004d;
+}

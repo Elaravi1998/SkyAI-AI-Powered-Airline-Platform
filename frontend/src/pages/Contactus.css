@@ -1,0 +1,464 @@
+/* Executive Lufthansa Contact Us Styling */
+
+.contact-page-wrapper {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: #1e293b;
+  padding-bottom: 60px;
+}
+
+/* Hero Section */
+.contact-hero-section {
+  background: linear-gradient(135deg, #00004d 0%, #001f66 100%);
+  color: #ffffff;
+  padding: 60px 0 80px 0;
+  text-align: center;
+  position: relative;
+  box-shadow: inset 0 -10px 20px rgba(0,0,0,0.15);
+}
+
+.contact-badge {
+  background: rgba(255, 171, 0, 0.15);
+  color: #ffab00;
+  border: 1px solid rgba(255, 171, 0, 0.4);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.contact-title {
+  font-size: 38px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.contact-subtitle {
+  font-size: 16px;
+  color: #cbd5e1;
+  max-width: 600px;
+  margin: 0 auto 32px auto;
+  line-height: 1.6;
+}
+
+/* Search Box */
+.contact-search-box {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 30px;
+  padding: 6px 8px 6px 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.contact-search-box .search-icon {
+  color: #64748b;
+  font-size: 18px;
+  margin-right: 12px;
+}
+
+.contact-search-box .search-input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+  color: #1e293b;
+}
+
+.contact-search-box .search-btn {
+  background: #ffab00;
+  color: #00004d;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 24px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.contact-search-box .search-btn:hover {
+  background: #e69900;
+  transform: translateY(-1px);
+}
+
+/* Contact Cards Row */
+.contact-cards-container {
+  margin-top: -40px;
+  position: relative;
+  z-index: 10;
+}
+
+.info-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.highlight-card {
+  border: 2px solid #ffab00;
+  background: #fffdf5;
+}
+
+.info-card-icon {
+  width: 48px;
+  height: 48px;
+  background: #e0e7ff;
+  color: #00004d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px auto;
+  font-size: 20px;
+}
+
+.gold-icon {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.info-card h5 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #00004d;
+  margin-bottom: 6px;
+}
+
+.info-card p {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.info-card-link {
+  color: #00004d;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.info-card-badge {
+  font-size: 11px;
+  color: #b45309;
+  font-weight: 700;
+  background: #fef3c7;
+  padding: 4px 10px;
+  border-radius: 10px;
+}
+
+/* Accordion Topics Section */
+.contact-topics-section {
+  padding: 50px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #00004d;
+}
+
+.section-header p {
+  font-size: 15px;
+  color: #64748b;
+}
+
+.accordion-item-custom {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.accordion-header-custom {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  font-weight: 700;
+  color: #00004d;
+  transition: background 0.2s ease;
+}
+
+.accordion-header-custom:hover {
+  background: #f8fafc;
+}
+
+.accordion-header-custom.open {
+  background: #eff6ff;
+  border-bottom: 1px solid #dbeafe;
+}
+
+.accordion-title-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.topic-arrow {
+  font-size: 20px;
+  color: #ffab00;
+}
+
+.accordion-body-custom {
+  padding: 16px 20px;
+  background: #ffffff;
+}
+
+.accordion-body-custom ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.accordion-body-custom li {
+  margin-bottom: 10px;
+}
+
+.accordion-body-custom li:last-child {
+  margin-bottom: 0;
+}
+
+.accordion-body-custom a {
+  color: #334155;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease;
+}
+
+.accordion-body-custom a:hover {
+  color: #00004d;
+}
+
+/* FAQ Section */
+.faq-section {
+  padding: 40px 0;
+  background: #ffffff;
+}
+
+.faq-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 18px 20px;
+  border-radius: 12px;
+  height: 100%;
+}
+
+.faq-icon {
+  font-size: 22px;
+  color: #00004d;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.faq-content h6 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #00004d;
+  margin-bottom: 6px;
+}
+
+.faq-link {
+  color: #ffab00;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.faq-link:hover {
+  color: #00004d;
+}
+
+/* Contact Form Section */
+.contact-form-section {
+  padding: 60px 0;
+}
+
+.contact-form-info h3 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #00004d;
+  margin-bottom: 12px;
+}
+
+.contact-form-info p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.contact-bullet {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.bullet-icon {
+  color: #16a34a;
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.contact-bullet strong {
+  color: #00004d;
+  font-size: 15px;
+  display: block;
+}
+
+.contact-bullet p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.form-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.form-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #00004d;
+  margin-bottom: 6px;
+}
+
+.form-control-custom {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-control-custom:focus {
+  border-color: #00004d;
+  box-shadow: 0 0 0 3px rgba(0, 0, 77, 0.1);
+}
+
+.submit-support-btn {
+  background: #00004d;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submit-support-btn:hover {
+  background: #ffab00;
+  color: #00004d;
+}
+
+/* Useful Services */
+.useful-services-section {
+  padding: 40px 0;
+}
+
+.useful-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+  height: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.useful-card-icon {
+  font-size: 32px;
+  color: #00004d;
+  margin-bottom: 12px;
+}
+
+.useful-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #00004d;
+  margin-bottom: 8px;
+}
+
+.useful-card p {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.useful-card-btn {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #f1f5f9;
+  color: #00004d;
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.useful-card-btn:hover {
+  background: #00004d;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .contact-title {
+    font-size: 28px;
+  }
+  .contact-search-box {
+    flex-direction: column;
+    padding: 12px;
+    border-radius: 16px;
+    gap: 10px;
+  }
+  .contact-search-box .search-btn {
+    width: 100%;
+  }
+}

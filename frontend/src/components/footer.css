@@ -1,0 +1,38 @@
+/*Footer */
+.footer{
+    background-color: #00004d ;
+    
+}
+
+.search{
+    border: none;
+    border-bottom: solid;
+    background-color: #00004d;
+    color: white !important;
+    margin-top: 30px;
+    margin-left: 25px;
+    font-size: larger;
+    padding-right: 50px;
+}
+.F1{
+    color: white;
+    margin-top: 30px;
+    text-align: right;
+}
+.footer-links{
+    color:white;
+}
+
+.R1{
+    color:white !important;
+}
+.footer-bottom-links{
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+
+/*Ending Footer*/
